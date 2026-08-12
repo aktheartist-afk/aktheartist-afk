@@ -17,3 +17,4 @@ Next.js App Router, TypeScript strict mode, PostgreSQL with row-level tenant iso
 - [Microsoft Security Periodic Table](https://aktheartist-afk.github.io/mssec-periodic-table/): interactive map of Microsoft Security products to Zero Trust pillars and NIST CSF 2.0
 - [valty.ai](https://www.valty.ai)
 - [LinkedIn](https://www.linkedin.com/in/adilkaram)
+
